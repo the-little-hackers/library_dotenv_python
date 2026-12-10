@@ -203,14 +203,14 @@ files = [
 
 [[package]]
 name = "platformdirs"
-version = "4.14.9"
+version = "4.14.10"
 description = "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`."
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "platformdirs-4.14.9-py3-none-any.whl", hash = "sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea"},
-    {file = "platformdirs-4.14.9.tar.gz", hash = "sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d"},
+    {file = "platformdirs-4.14.10-py3-none-any.whl", hash = "sha256:07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207"},
+    {file = "platformdirs-4.14.10.tar.gz", hash = "sha256:4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0"},
 ]
 
 [[package]]
@@ -551,7 +551,7 @@ python-dateutil = ">=2.9.0,<3.0.0"
 type = "git"
 url = "https://github.com/the-little-hackers/library_thelittlehackers-core_python.git"
 reference = "HEAD"
-resolved_reference = "0d1756ab497093512d842b6ff2330739fbca6a09"
+resolved_reference = "cc07cb2f702c505e682088454993bfbe2f80f25a"
 
 [[package]]
 name = "typing-extensions"
