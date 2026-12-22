@@ -191,14 +191,14 @@ re2 = ["google-re2 (>=1.1)"]
 
 [[package]]
 name = "phonenumbers"
-version = "9.0.45"
+version = "9.0.46"
 description = "Python version of Google's common library for parsing, formatting, storing and validating international phone numbers."
 optional = false
 python-versions = ">=2.5"
 groups = ["main"]
 files = [
-    {file = "phonenumbers-9.0.45-py2.py3-none-any.whl", hash = "sha256:2bfce602d4256317daedaf54749d09c37dca6013f2d35b6c640b763206f93b80"},
-    {file = "phonenumbers-9.0.45.tar.gz", hash = "sha256:965de6fdf10f5f6f2278154ad461713204f75e197f9fa8244710c52808a48794"},
+    {file = "phonenumbers-9.0.46-py2.py3-none-any.whl", hash = "sha256:d136471fcdcffcb335afe2707fbb741cc6e607186ca0e067922714a4ff352b83"},
+    {file = "phonenumbers-9.0.46.tar.gz", hash = "sha256:8d06606ae07b942d7b0824f22ca07e42e434ab13d3fc72a2ae7f4f577c4f0dfb"},
 ]
 
 [[package]]
@@ -551,7 +551,7 @@ python-dateutil = ">=2.9.0,<3.0.0"
 type = "git"
 url = "https://github.com/the-little-hackers/library_thelittlehackers-core_python.git"
 reference = "HEAD"
-resolved_reference = "3ec3eef5709709ef23d0fb8597d66d870cb8b517"
+resolved_reference = "e719a0591358803f2a751e15a421e990e9e148f7"
 
 [[package]]
 name = "typing-extensions"
